@@ -1,0 +1,146 @@
+﻿namespace = xorme_ai_estate_privileges
+xorme_ai_estate_privileges.1 = {
+    type = country_event
+    hidden = yes
+
+    immediate = {
+        trigger_event_silently = {
+			id = xorme_ai_estate_privileges.2
+			days = 1 
+		}
+    }
+}
+
+xorme_ai_estate_privileges.2 = {
+    type = country_event
+    hidden = yes
+
+    immediate = {
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:joint_assembly_decrees = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:nobles_estate
+                NOT = { has_estate_privilege = estate_privilege:joint_assembly_decrees }
+            }
+            grant_estate_privilege = estate_privilege:joint_assembly_decrees
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:peasants_allowed_weapons_privilege = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:peasants_estate
+                NOT = { has_estate_privilege = estate_privilege:peasants_allowed_weapons_privilege }
+            }
+            grant_estate_privilege = estate_privilege:peasants_allowed_weapons_privilege
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:building_roads_rights = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:burghers_estate
+                NOT = { has_estate_privilege = estate_privilege:building_roads_rights }
+            }
+            grant_estate_privilege = estate_privilege:building_roads_rights
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:dhimmi_pact_of_umar = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:dhimmi_estate
+                NOT = { has_estate_privilege = estate_privilege:dhimmi_pact_of_umar }
+            }
+            grant_estate_privilege = estate_privilege:dhimmi_pact_of_umar
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:elaborate_court_ceremonies = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:nobles_estate
+                NOT = { has_estate_privilege = estate_privilege:elaborate_court_ceremonies }
+            }
+            grant_estate_privilege = estate_privilege:elaborate_court_ceremonies
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:control_over_monetary_policy = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:burghers_estate
+                NOT = { has_estate_privilege = estate_privilege:control_over_monetary_policy }
+            }
+            grant_estate_privilege = estate_privilege:control_over_monetary_policy
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:tribes_tribal_levies = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:tribes_estate
+                NOT = { has_estate_privilege = estate_privilege:tribes_tribal_levies }
+            }
+            grant_estate_privilege = estate_privilege:tribes_tribal_levies
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:market_fairs = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:burghers_estate
+                NOT = { has_estate_privilege = estate_privilege:market_fairs }
+            }
+            grant_estate_privilege = estate_privilege:market_fairs
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:clerical_advisory_council = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:clergy_estate
+                NOT = { has_estate_privilege = estate_privilege:clerical_advisory_council }
+            }
+            grant_estate_privilege = estate_privilege:clerical_advisory_council
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                estate_privilege:embellish_great_works_of_faith = { is_allowed_for = root is_implementable_in = root }
+                country_has_estate = estate_type:clergy_estate
+                NOT = { has_estate_privilege = estate_privilege:embellish_great_works_of_faith }
+            }
+            grant_estate_privilege = estate_privilege:embellish_great_works_of_faith
+            set_variable = { name = xorme_ai_estate_privileges_received_months months = 36 }
+        }
+
+        # Remove harmful privileges
+        if = {
+            limit = {
+                is_ai = yes
+                country_has_estate = estate_type:nobles_estate
+                has_estate_privilege = estate_privilege:share_of_the_spoils
+            }
+            revoke_estate_privilege = estate_privilege:share_of_the_spoils
+        }
+
+        if = {
+            limit = {
+                is_ai = yes
+                country_has_estate = estate_type:nobles_estate
+                has_estate_privilege = estate_privilege:feudal_mercenary_contracts
+            }
+            revoke_estate_privilege = estate_privilege:feudal_mercenary_contracts
+        }
+    }
+}

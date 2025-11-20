@@ -1,0 +1,12 @@
+﻿{
+	"name":	"Xorme - AI",
+	"id":	"xorme_ai",
+	"version":	"1.0.0",
+	"supported_game_version":	"1.0.*",
+	"short_description":	"Xorme - AI",
+	"tags":	["Balance", "Diplomacy", "Fixes", "Gameplay", "Military", "User Interface", "Utilities"],
+	"relationships":	[],
+	"game_custom_data" : {
+		"multiplayer_synchronized" : true
+	}
+}

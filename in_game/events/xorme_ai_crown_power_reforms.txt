@@ -1,0 +1,380 @@
+﻿namespace = xorme_ai_crown_power_reforms
+xorme_ai_crown_power_reforms.1 = {
+    type = country_event
+    hidden = yes
+
+    immediate = {
+		trigger_event_silently = {
+			id = xorme_ai_crown_power_reforms.2
+			days = 1 
+		}
+    }
+}
+
+xorme_ai_crown_power_reforms.2 = {
+    type = country_event
+    hidden = yes
+
+    immediate = {
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:universal_serfdom = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:universal_serfdom
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:universal_serfdom
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:centralization_of_power_act = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:centralization_of_power_act
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:centralization_of_power_act
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:irish_earldom_reform = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:irish_earldom_reform
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:irish_earldom_reform
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:prussian_monarchy = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:prussian_monarchy
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:prussian_monarchy
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:ambrosian_republic_reform = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:ambrosian_republic_reform
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:ambrosian_republic_reform
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:manden_kurufa_reform = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:manden_kurufa_reform
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:manden_kurufa_reform
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:russian_absolutism = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:russian_absolutism
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:russian_absolutism
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:state_controlled_church = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:state_controlled_church
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:state_controlled_church
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:four_articles = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:four_articles
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:four_articles
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:libertas_affectandi = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:libertas_affectandi
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:libertas_affectandi
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:japanese_imperial_family = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:japanese_imperial_family
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:japanese_imperial_family
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:reformed_nahuatl_society = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:reformed_nahuatl_society
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:reformed_nahuatl_society
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:modern_imperial_army = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:modern_imperial_army
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:modern_imperial_army
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:kritai_katholikoi_reformed = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:kritai_katholikoi_reformed
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:kritai_katholikoi_reformed
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:court_of_the_star_chamber_reform = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:court_of_the_star_chamber_reform
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:court_of_the_star_chamber_reform
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:zimbabwe_royal_cattle_control = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:zimbabwe_royal_cattle_control
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:zimbabwe_royal_cattle_control
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:control_of_the_mahdali_coinage_reform = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:control_of_the_mahdali_coinage_reform
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:control_of_the_mahdali_coinage_reform
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:autocracy = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:autocracy
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:autocracy
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:royal_decree = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:royal_decree
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:royal_decree
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+        if = {
+            limit = {
+                is_ai = yes
+                government_reform:feudal_nobility = {
+                    is_allowed_for = root
+                    is_available_for = root
+                }
+                NOT = {
+                    has_reform = government_reform:feudal_nobility
+                }
+                num_open_reform_slots >= 1
+            }
+            add_reform = government_reform:feudal_nobility
+            if = {
+                limit = { NOT = { has_variable = xorme_ai_crown_power_reforms_received_months } }
+                set_variable = { name = xorme_ai_crown_power_reforms_received_months months = 36 }
+            }
+        }
+    }
+}
