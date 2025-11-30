@@ -1,4 +1,15 @@
 ﻿#generate through code
+cb_war_from_event = {
+	visible = {
+		always = no
+	}
+	
+	ai_cede_province_desire = 500
+	ai_subjugation_desire = 500
+	ai_cede_location_desire = 10
+
+	war_goal_type = superiority
+}
 
 cb_none = {
 	allow_declaration = {
@@ -10,6 +21,7 @@ cb_none = {
                     target = scope:target
                     value <= 0.75
                 }
+				scope:target:defensive_alliance_strength > 1.3
 			}
 			always = no
 		}
@@ -19,29 +31,6 @@ cb_none = {
 	ai_cede_location_desire = 10
 
 	no_cb = yes
-	war_goal_type = superiority
-}
-
-cb_war_from_event = {
-	visible = {
-		always = no
-	}
-	allow_declaration = {
-		trigger_if = {
-			limit = {
-				is_ai = yes
-                relative_strength = {
-                    target = scope:target
-                    value <= 0.75
-                }
-			}
-			always = no
-		}
-	}
-	ai_cede_province_desire = 500
-	ai_subjugation_desire = 500
-	ai_cede_location_desire = 10
-
 	war_goal_type = superiority
 }
 

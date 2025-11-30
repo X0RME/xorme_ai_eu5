@@ -2,12 +2,19 @@
 xorme_ai_estate_privileges.1 = {
     type = country_event
     hidden = yes
+    fire_only_once = yes 	# may fire only once during a campaign, regardless of nation
+    hidden = yes
 
     immediate = {
-        trigger_event_silently = {
-			id = xorme_ai_estate_privileges.2
-			days = 1 
-		}
+        every_country = {
+            limit = {
+                is_ai = yes
+            }
+            trigger_event_silently = {
+                id = xorme_ai_estate_privileges.2
+                days = 1 
+            }
+        }
     }
 }
 

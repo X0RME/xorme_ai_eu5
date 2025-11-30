@@ -4,9 +4,12 @@
         is_ai = yes
         has_any_active_disaster = no
         is_during_bankruptcy = no
-        great_power_score > 30
         stability >= 15
         num_of_diplomats >= 1
+        OR = {
+            great_power_score > 30
+            is_member_of_international_organization = international_organization:japanese_shogunate
+        }
     }
 
     recipient_trigger = {
@@ -14,6 +17,7 @@
         NOT = { scope:recipient = { is_allied_with = { target = scope:actor } } }
         NOT = { scope:recipient = { is_at_war_with = scope:actor } }
         NOT = { scope:actor = { has_truce_with = scope:recipient } }
+        NOT = { scope:actor = { has_casus_belli_on = scope:recipient } }
         scope:recipient = { is_independent_or_autonomous_subject = yes }
         scope:actor = {
             can_declare_war_on = scope:recipient
@@ -68,6 +72,7 @@
         OR = {
             scope:actor = { has_truce_with = scope:recipient }
             scope:recipient = { is_allied_with = { target = scope:actor } }
+            scope:actor = { has_casus_belli_on = scope:recipient }
         }
     }
     
